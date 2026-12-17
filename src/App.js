@@ -1,8 +1,5 @@
-import ReactDOM from "react-dom/client"
+
 import { BrowserRouter,Routes,Route} from "react-router-dom";
-import Header from "./Components/Header"
-import Card from './Components/Card';
-import TodoContainer from './Components/TodoContainer';
 import Login from './Pages/Login';
 import Signup from './Pages/Signup';
 import Landing from './Pages/Landing';
